@@ -1,0 +1,9 @@
+# Render service for backend
+services:
+  - type: web
+    name: "iA-Arquitecto23-Backend"
+    env: node
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    autoDeploy: true
+    plan: free
